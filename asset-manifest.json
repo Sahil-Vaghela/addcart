@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Sahil-Vaghela/addcart/static/css/main.e6c13ad2.css",
+    "main.js": "/Sahil-Vaghela/addcart/static/js/main.1626a9d2.js",
+    "static/js/453.c7a4ab4d.chunk.js": "/Sahil-Vaghela/addcart/static/js/453.c7a4ab4d.chunk.js",
+    "index.html": "/Sahil-Vaghela/addcart/index.html",
+    "main.e6c13ad2.css.map": "/Sahil-Vaghela/addcart/static/css/main.e6c13ad2.css.map",
+    "main.1626a9d2.js.map": "/Sahil-Vaghela/addcart/static/js/main.1626a9d2.js.map",
+    "453.c7a4ab4d.chunk.js.map": "/Sahil-Vaghela/addcart/static/js/453.c7a4ab4d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.1626a9d2.js"
+  ]
+}
